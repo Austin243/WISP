@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  If you use WISP, please cite the preprint given under preferred-citation.
+title: "WISP: spin-resolved electron localization function from atomic structure"
+type: software
+authors:
+  - family-names: Ellis
+    given-names: Austin
+version: 1.0.0
+license: BSD-3-Clause
+repository-code: "https://github.com/Austin243/WISP"
+keywords:
+  - electron localization function
+  - chemical bonding
+  - magnetism
+  - electrides
+  - equivariant neural networks
+  - materials
+preferred-citation:
+  type: article
+  title: "WISP: Learning Spin-Resolved Electron Localization from Atomic Environments"
+  authors:
+    - family-names: Ellis
+      given-names: Austin
+  journal: ChemRxiv
+  year: 2026
+  doi: 10.26434/chemrxiv.15011092/v2

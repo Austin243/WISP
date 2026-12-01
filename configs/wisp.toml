@@ -1,0 +1,32 @@
+# Settings of the released WISP weights. Paths are relative to this file.
+# The weights were trained on four GPUs, with 16 structures on each per update.
+[model]
+channels = 32
+lmax = 2
+num_interactions = 2
+correlation = 3
+query_correlation = 2
+atom_cutoff = 5.0
+query_cutoff = 5.0
+num_radial = 8
+radial_hidden = 64
+avg_num_neighbors = 16.0
+origin_scale = 0.1
+
+[training]
+data = "../data/manifest.json"
+moments = "../data/site_moments.npz"
+output_dir = "../runs/wisp"
+far_field = true
+epochs = 40
+structures_per_gpu = 16
+loader_workers = 12
+queries_per_structure = 512
+validation_queries_per_structure = 2048
+validation_structures_per_gpu = 8
+learning_rate = 0.004
+weight_decay = 0.00001
+gradient_clip = 5.0
+seed = 42
+device = "cuda"
+checkpoint_every_steps = 500

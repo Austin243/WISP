@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+runs/
+data/
+*.npy
+*.npz
+*.pt
+*.pth
+!src/wisp/weights/*.pt
+.DS_Store
